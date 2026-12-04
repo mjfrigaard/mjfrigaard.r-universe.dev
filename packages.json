@@ -3,5 +3,9 @@
     "package": "sap",
     "url": "https://github.com/mjfrigaard/sap",
     "branch": "22_webr"
+  },
+  {
+    "package": "perfinr",
+    "url": "https://github.com/mjfrigaard/perfinr"
   }
 ]
